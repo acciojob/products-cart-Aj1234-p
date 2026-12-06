@@ -44,6 +44,7 @@ function App() {
   return (
     <>
       <div id='main'>
+        <h1>List of Products</h1>
         <div className='container'>
         {
           arr.map(item=>(
